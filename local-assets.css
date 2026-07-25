@@ -1,0 +1,17 @@
+/* Locally supplied business product photographs */
+.cotton { background-image: url("assets/cottonseed-cake.jpg"); }
+.soybean { background-image: url("assets/soyabean-cake.webp"); }
+.wheat { background-image: url("assets/wheat-bran.webp"); }
+.maize { background-image: url("assets/maize-feed.jpg"); }
+.pellets { background-image: url("assets/cottonseed-pellets.jfif"); }
+.mineral { background-image: url("assets/mineral-mixture.jfif"); }
+.chickpea { background-image: url("assets/chickpea-bran.jfif"); }
+
+/* Locally stored main section photographs */
+.hero-image {
+  background-image: url("assets/hero-section-cattle-image.avif");
+}
+
+.service-image {
+  background-image: url("assets/why-choose-us.png");
+}
